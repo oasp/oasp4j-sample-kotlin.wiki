@@ -1,6 +1,2 @@
 
-
-:toc: macro
-toc::[]
-
-= Introduction to Oasp4j kotlin
+# Introduction to Oasp4j kotlin
