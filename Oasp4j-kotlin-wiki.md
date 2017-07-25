@@ -1,5 +1,4 @@
-:toc: macro
-toc::[]
+
 # Introduction to Oasp4j kotlin
   
  Welcome to oasp4j kotlin. oasp4j sample application will be available on kotlin as part of Devcon product. As demand in the market rise for kotlin programming. I would be great to provide an oasp4j app to the client in kotlin. This will make Devcon as the more robust product.  
@@ -23,7 +22,7 @@ Kotlin oasp4j:
 - Declare and extends the abstract class
 - Final class and method 
 
-= Kotlin class
+## ## = Kotlin class
  
 
 
