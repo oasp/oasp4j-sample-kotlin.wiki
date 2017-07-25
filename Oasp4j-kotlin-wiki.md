@@ -6,5 +6,5 @@
   Kotlin is statically typed programming language.This language has many advantages over Java language. It required very less code to program any application and its execution is fast as compared to other languages.
 
 # Java to kotlin conversion 
- As we know oas4j is written in Java language . This application converted to kotlin with the help oops concepts and kotlin language syntax. 
+ As we know oas4j is written in Java language .We have converted this application to kotlin with the help oops concepts and kotlin language syntax. 
  
