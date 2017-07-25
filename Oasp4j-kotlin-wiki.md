@@ -23,6 +23,7 @@ Kotlin oasp4j:
 - Final class and method 
 
 ### Write Kotlin class
+
 [source,bash]
 ----
 package com.carpool;
