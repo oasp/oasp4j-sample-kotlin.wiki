@@ -22,7 +22,7 @@ Kotlin oasp4j:
 - Declare and extends the abstract class
 - Final class and method 
 
-# Kotlin class
+= Kotlin class
  
 
 
