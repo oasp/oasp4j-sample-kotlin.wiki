@@ -14,7 +14,7 @@ Kotlin oasp4j:
 - kotlin Main method
 - Constructor in kotlin 
 - Define variables and access specifier
-- data classes (same and Pojo Class)
+- Data class (Pojo Class)
 - Way to use getter and setter
 - Declare static variable 
 - Declare and access static method 
