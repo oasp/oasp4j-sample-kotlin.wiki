@@ -23,10 +23,8 @@ Kotlin oasp4j:
 - Final class and method 
 
 ### Write Kotlin class
- 
-[source,bash]
-----
-package com.carpool
+
+  `package com.carpool
 
 import org.springframework.boot.SpringApplication
 import org.springframework.boot.actuate.autoconfigure.EndpointAutoConfiguration
@@ -51,7 +49,9 @@ open class SpringBootApp
         SpringApplication.run(SpringBootApp::class.java, *args)
     }
 
+`
+   
 
-----
+
 
  
