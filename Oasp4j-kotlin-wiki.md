@@ -10,5 +10,18 @@
 
 Kotlin oasp4j:
 
+- Write kotlin class
+- kotlin Main method
+- Constructor in kotlin 
+- Define variables and access specifier
+- data classes (same and Pojo Class)
+- Way to use getter and setter
+- Declare static variable 
+- Declare and access static method 
+- Declare and implement interface
+- Declare and extends the abstract class
+- Final class and method 
+ 
+
 
  
