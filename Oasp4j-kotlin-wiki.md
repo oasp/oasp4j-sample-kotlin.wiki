@@ -24,9 +24,7 @@ Kotlin oasp4j:
 
 ## Write Kotlin class
 
-[source,bash]
-----
-package com.carpool;
+'package com.carpool;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.actuate.autoconfigure.EndpointAutoConfiguration;
@@ -52,9 +50,7 @@ public class SpringBootApp {
     SpringApplication.run(SpringBootApp.class, args);
   }
 }
-
-----
-
+'
 
 
 
