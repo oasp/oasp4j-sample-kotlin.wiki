@@ -46,5 +46,5 @@ class NoActiveUserException
 
 }
   ```
- Kotlin class shows the primary constructor. There is a different way to define a constructor in kotlin, with constructor keyword we can see in above example. We can also define a constructor with the header of the class as use  ApplicationBusinessException class to pass a value to its super class. 
+  Above Kotlin class show the example of primary constructor. There is a different way to define a constructor in kotlin, with constructor keyword we can see in above example. We can also define a constructor with the header of the class as use  ApplicationBusinessException class to pass a value to its super class. 
 
