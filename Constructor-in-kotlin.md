@@ -46,3 +46,5 @@ class NoActiveUserException
 
 }
   ```
+ Kotlin class shows the primary constructor.   
+
