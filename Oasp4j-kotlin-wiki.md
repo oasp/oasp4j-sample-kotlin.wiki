@@ -37,7 +37,16 @@ public class SpringBootBatchApp {
 }
   ```   
 
+  **Kotlin class** 
+   SpringBootBatchApp.Kt
 
+```java 
+open class SpringBootBatchApp 
+    fun main(args: Array<String>) {
+
+        SpringApplication.run(SpringBootApp::class.java, *args)
+    }
+  ```
 
    
 
