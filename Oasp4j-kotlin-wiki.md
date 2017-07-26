@@ -38,7 +38,7 @@ public class SpringBootBatchApp {
   ```   
 
   **Kotlin class** 
-   SpringBootBatchApp.Kt
+   SpringBootBatchApp.kt
 
 ```kotlin
 open class SpringBootBatchApp 
