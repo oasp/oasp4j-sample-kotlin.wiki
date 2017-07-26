@@ -50,7 +50,7 @@ open class SpringBootBatchApp
  We can see diffence in java and kotlin class in above code.  
   - In kotlin class , no need close the class
   - kotlin class is final by default , use open keyword to use as non-final class
-  - Main method is define as entry point ot run any program with fun keyword and args array of string for input command line arguments.    
+  - Main function is define as entry point to run any program . fun keyword use for function and args array of string for the input to command line arguments.    
   
  
 
