@@ -47,8 +47,9 @@ open class SpringBootBatchApp
         SpringApplication.run(SpringBootApp::class.java, *args)
     }
   ```
-
-   
+ We can see diffence in java and kotlin class in above code.  
+  - In kotlin class , no need close the class
+  - kotlin class is final by default .  
 
 
 
