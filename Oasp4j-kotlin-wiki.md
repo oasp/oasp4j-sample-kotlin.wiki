@@ -12,7 +12,7 @@ Kotlin oasp4j:
 
 - Write kotlin class
 - Constructor in kotlin 
-- Define variables and access specifier
+- Properties and Fields
 - Data class (Pojo Class)
 - Way to use getter and setter
 - Declare static variable 
