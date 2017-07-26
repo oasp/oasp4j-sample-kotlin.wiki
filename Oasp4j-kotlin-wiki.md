@@ -27,6 +27,15 @@ Kotlin oasp4j:
 
   **Java class** 
    SpringBootBatchApp.java
+   ```java 
+public class SpringBootBatchApp {
+
+  public static void main(String[] args) {
+
+    SpringApplication.run(SpringBootApp.class, args);
+  }
+}
+  ```   
 
 
 
