@@ -29,4 +29,20 @@ public class NoActiveUserException extends ApplicationBusinessException {
 
 }
   ```
-    
+ **kotlin class:** NoActiveUserException.kt
+  ```java 
+class NoActiveUserException
+/**
+ * The constructor.
+
+ * @param cause The root cause of this exception.
+ */
+@JvmOverloads constructor(cause: Throwable) : ApplicationBusinessException(cause, createBundle(NlsBundleApplicationRoot::class.java).errorNoActiveUser()) {
+    companion object {
+
+        /** UID for serialization.  */
+        private val serialVersionUID = 1L
+    }
+
+}
+  ```
