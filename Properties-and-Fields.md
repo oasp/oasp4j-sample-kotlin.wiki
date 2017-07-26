@@ -1,6 +1,7 @@
   Classes in Kotlin can have properties. These can be declared as mutable, using the **var** keyword or read-only using the **val** keyword.
 
-**Java class with properties and fields:**
+
+** Java class with properties and fields:**
 ApplicationPersistenceEntity.java
 ```java 
 @MappedSuperclass
@@ -179,3 +180,9 @@ abstract class ApplicationPersistenceEntity : ApplicationEntity, MutablePersiste
 
   ```
   ## Access specifier in kotlin 
+    Kotlin also having the access specifier like Java,  but some change in kotlin specifier as described below.
+
+  *  private means visible inside this class only (including all its members);
+   protected — same as private + visible in subclasses too;
+internal — any client inside this module who sees the declaring class sees its internal members;
+public — any client who sees the declaring class sees its public members.  
