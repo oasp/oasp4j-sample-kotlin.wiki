@@ -11,7 +11,6 @@
 Kotlin oasp4j:
 
 - Write kotlin class
-- kotlin Main method
 - Constructor in kotlin 
 - Define variables and access specifier
 - Data class (Pojo Class)
