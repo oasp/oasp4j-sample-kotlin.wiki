@@ -179,7 +179,7 @@ abstract class ApplicationPersistenceEntity : ApplicationEntity, MutablePersiste
 
 
   ```
-  To define property in class kotlin simply name it followed by Its type . It can be initialized with equal opratoer 
+  To define property in class kotlin simply name it followed by Its type . It can be initialized with assignment operator.
   Example:
 ```kotlin
 var id: Long? = null  
