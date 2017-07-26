@@ -30,7 +30,7 @@ public class NoActiveUserException extends ApplicationBusinessException {
 }
   ```
  **kotlin class:** NoActiveUserException.kt
-  ```java 
+  ```kotlin
 class NoActiveUserException
 /**
  * The constructor.
