@@ -178,4 +178,4 @@ abstract class ApplicationPersistenceEntity : ApplicationEntity, MutablePersiste
 
 
   ```
-  ##Access specifier in kotlin 
+  ## Access specifier in kotlin 
