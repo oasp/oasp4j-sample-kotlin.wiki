@@ -1,6 +1,7 @@
   Classes in Kotlin can have properties. These can be declared as mutable, using the **var** keyword or read-only using the **val** keyword.
 
 **Java class with properties and fields**
+ApplicationPersistenceEntity.java
 ```java 
 @MappedSuperclass
 public abstract class ApplicationPersistenceEntity implements ApplicationEntity, MutablePersistenceEntity<Long> {
@@ -94,4 +95,86 @@ public abstract class ApplicationPersistenceEntity implements ApplicationEntity,
     }
   }
 }
+  ```
+**kotlin class** ApplicationPersistenceEntity.kt
+```kotlin
+@MappedSuperclass
+abstract class ApplicationPersistenceEntity : ApplicationEntity, MutablePersistenceEntity<Long> {
+
+    /** @see .getId
+     */
+    private var id: Long? = null
+
+    /** @see .getModificationCounter
+     */
+    private var modificationCounter: Int = 0
+
+    /** @see .getRevision
+     */
+    private var revision: Number = 0
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.AUTO)
+    override fun getId(): Long? {
+
+        return this.id
+    }
+
+    /**
+     * {@inheritDoc}
+     */
+    override fun setId(id: Long?) {
+
+        this.id = id
+    }
+
+    @Version
+    override fun getModificationCounter(): Int {
+
+        return this.modificationCounter
+    }
+
+    override fun setModificationCounter(version: Int) {
+
+        this.modificationCounter = version
+    }
+
+    @Transient
+    override fun getRevision(): Number {
+
+        return this.revision
+    }
+
+    /**
+     * @param revision the revision to set
+     */
+    override fun setRevision(revision: Number) {
+
+        this.revision = revision
+    }
+
+    override fun toString(): String {
+
+        val buffer = StringBuilder()
+        toString(buffer)
+        return buffer.toString()
+    }
+
+    /**
+     * Method to extend [.toString] logic.
+
+     * @param buffer is the [StringBuilder] where to [append][StringBuilder.append] the string
+     * *        representation.
+     */
+    protected fun toString(buffer: StringBuilder) {
+
+        buffer.append(javaClass.simpleName)
+        if (this.id != null) {
+            buffer.append("[id=")
+            buffer.append(""+this.id)
+            buffer.append("]")
+        }
+    }
+
+
   ```
