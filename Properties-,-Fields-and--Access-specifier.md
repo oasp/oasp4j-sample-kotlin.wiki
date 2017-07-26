@@ -182,7 +182,7 @@ abstract class ApplicationPersistenceEntity : ApplicationEntity, MutablePersiste
   To define property in class kotlin simply name it followed by Its type . Ex :
   
 ```kotlin var id: Long? = null , var modificationCounter: Int = 0 ,var revision: Number = 0
-``
+```
 
   ## Access specifier in kotlin 
 
