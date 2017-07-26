@@ -1,6 +1,6 @@
   Classes in Kotlin can have properties. These can be declared as mutable, using the **var** keyword or read-only using the **val** keyword.
 
-**Java class with properties and fields**
+**Java class with properties and fields:**
 ApplicationPersistenceEntity.java
 ```java 
 @MappedSuperclass
