@@ -40,7 +40,7 @@ public class SpringBootBatchApp {
   **Kotlin class** 
    SpringBootBatchApp.Kt
 
-```java 
+```kotlin
 open class SpringBootBatchApp 
     fun main(args: Array<String>) {
 
