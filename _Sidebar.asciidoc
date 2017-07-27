@@ -1,4 +1,4 @@
 = Oasp4j kotlin
 == Getting Started
 * link:wiki[Home]
-* link:Constructor-in-kotlin[Devcon]
+* link:Constructor-in-kotlin[Constructor]
