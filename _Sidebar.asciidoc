@@ -4,7 +4,7 @@
 * link:Oasp4j-kotlin-wiki[Introduction]
 * link:Constructor-in-kotlin[Constructor]
 * link:Data-class-(Pojo-Class)[Data Class]
-* link:Constructor-in-kotlin[Constructor]
+* link:Properties-,-Fields-and--Access-specifier[Properties and Fields]
 * link:Constructor-in-kotlin[Constructor]
 * link:Constructor-in-kotlin[Constructor]
 * link:Constructor-in-kotlin[Constructor]
