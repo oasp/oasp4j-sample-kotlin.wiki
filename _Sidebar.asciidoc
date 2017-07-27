@@ -1,4 +1,4 @@
 = Oasp4j kotlin
 == Getting Started
-* link:Home[Home]
+* link:Home[Home-data]
 * link:Constructor in kotlin[Constructor in kotlin]
