@@ -14,7 +14,6 @@ Kotlin oasp4j:
 - Constructor in kotlin 
 - Properties and Fields
 - Data class (Pojo Class)
-- Way to use getter and setter
 - Declare static variable 
 - Declare and access static method 
 - Declare and implement interface
