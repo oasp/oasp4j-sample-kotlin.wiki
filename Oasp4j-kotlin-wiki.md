@@ -18,7 +18,7 @@ Kotlin oasp4j:
 - Declare and access static method 
 - Declare and implement interface
 - Declare and extends the abstract class
-- Final class and method 
+ 
 
 ## Write Kotlin class
    Writing  class in kotlin little diffrent from the Java . We have explain with below code example.       
