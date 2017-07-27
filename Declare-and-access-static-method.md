@@ -1,4 +1,4 @@
- The static method also defines with companion object in kotlin.
+ The static method also defines with companion object in kotlin.To access the static method by class name.
 
 **Java class :  UserData.java**
 
