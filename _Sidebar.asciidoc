@@ -1,7 +1,7 @@
 = Oasp4j kotlin
 == Getting Started
 * link:wiki[Home]
-* link:Write Kotlin class[Class]
+* link:Write-Kotlin-class[Class]
 * link:Constructor-in-kotlin[Constructor]
 * link:Data-class-(Pojo-Class)[Data Class]
 * link:Properties-,-Fields-and--Access-specifier[Properties and Fields]
