@@ -1,5 +1,3 @@
-
- ## Write Kotlin class
    Writing class in kotlin quite different from the Java. We have explained with below code example.       
 
   **Java class** 
