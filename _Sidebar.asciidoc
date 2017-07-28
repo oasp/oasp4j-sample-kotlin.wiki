@@ -4,7 +4,7 @@
 * link:Write-Kotlin-class[Class]
 * link:Constructor-in-kotlin[Constructor]
 * link:Data-class-(Pojo-Class)[Data Class]
-* link:Properties-,-Fields-and--Access-specifier[Properties and Fields]
+* link:Properties and Access specifier[Properties and Fields]
 * link:Static-and-constant-variable[Static and Constant variable]
 * link:Declare-and-access-static-method[Static method]
 * link:Declare-and-extends-the-abstract-class[Abstract class]
